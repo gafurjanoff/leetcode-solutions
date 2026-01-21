@@ -31,7 +31,6 @@ int *twoSum(int *nums, int numsSize, int target, int *returnSize) {
 
 
 
-
 int main() {
     int nums[] = {10, 7, 40, 30};
     int target = 50;
